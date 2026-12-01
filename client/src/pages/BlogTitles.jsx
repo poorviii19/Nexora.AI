@@ -39,7 +39,7 @@ const BlogTitles = () => {
         </div>
         <br/>
         <button className='w-full flex justify-center items-center gap-2
-        bg-gradient-to-r  from-[#1fee37] to-[#108916] text-white px-4
+        bg-gradient-to-r  from-[#108916] to-[#17bd2a] text-white px-4
          py-2 mt-6 text-sm rounded-lg cursor-pointer'>
             <Hash className='w-5' />
             Generate Title
